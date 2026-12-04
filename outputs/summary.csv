@@ -1,0 +1,20 @@
+,0
+dataset,EQUS.MINI
+schema,ohlcv-1d
+start,2023-04-03
+horizon_days,21
+top_frac,0.15
+cost_bps_default,10.0
+n_rows,83268
+n_symbols,100
+n_days,834
+features,"['ret_1d', 'ret_5d', 'ret_21d', 'ret_63d', 'mom_21_63', 'vol_21', 'vol_63', 'vol_ratio', 'amihud_21', 'dollar_vol_z_21', 'range_pct_21', 'close_to_high_21', 'rsi_14', 'skew_21']"
+lgbm_sharpe_net,-0.28172129419911157
+ridge_sharpe_net,-0.31577229045132965
+lgbm_minus_ridge_sharpe,0.03405099625221808
+lgbm_mean_rank_ic,0.01659596721512841
+lgbm_t_stat,-0.47420760033428055
+lgbm_max_drawdown,-0.2710675156678737
+sharpe_at_25bps,-0.4150911739660525
+date_min,2023-07-05
+date_max,2026-10-28

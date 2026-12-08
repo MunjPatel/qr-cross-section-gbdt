@@ -12,6 +12,9 @@ streamlit run app/dashboard.py
 pytest tests -q
 ```
 
+## Live demo
+
+[https://qr-cross-section-gbdt.streamlit.app/](https://qr-cross-section-gbdt.streamlit.app/)
 `.env` and `data/cache/` are gitignored. Committed files under `outputs/` power the demo if you have not re-run locally.
 
 Read `outputs/RESEARCH_MEMO.md` for OOS rank IC, Sharpe, and the cost curve.
